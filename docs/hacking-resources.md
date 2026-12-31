@@ -47,4 +47,4 @@ This section is under construction and will be revealed before the event start d
 ### Workshop FAQ
 
 !!! question "I can't attend the workshops in person. Will the materials be available online?"
-    All resources from the workshop will be shared in the HackTheBreak Discord server after the event, including recordings, slides, and any relevant links or materials.
+    All resources from the workshop will be shared in the QDSHacks Discord server after the event, including recordings, slides, and any relevant links or materials.
