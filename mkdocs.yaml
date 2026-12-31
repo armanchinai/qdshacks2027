@@ -1,0 +1,47 @@
+site_name: QDSHacks 2027
+site_url: https://armanchinai.github.io/qdshacks2027/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to dark mode
+      primary: teal
+
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to light mode
+      primary: teal
+  features:
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.tabs.link
+  logo: resources/qds.png
+  favicon: resources/qds.ico
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.snippets
+
+plugins:
+  - search
+
+nav:
+  - Introduction: index.md
+  - Event Details: event-details.md
+  - Hacking Resources: hacking-resources.md
+  - Competition Details: competition-details.md
+  - Rules: rules.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://qdshacks.com
