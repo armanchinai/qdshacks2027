@@ -108,7 +108,7 @@ During check-in you will:
 !!! warning "Bring ID"
     You may be asked to present **some form of identification** during check-in.
 
-Going to miss check-in? Don't worry! You can check in virtually by completing a Google Form that will be sent out to registered participants (more information on this process TBA Friday, March 13th). However, we highly encourage in-person check-in to get all the information and materials you need for the event. 
+Going to miss check-in? Don't worry! You can check in virtually by completing a Google Form that will be sent out to registered participants (more information on this process TBA Friday, March 23th). However, we highly encourage in-person check-in to get all the information and materials you need for the event. 
 
 ---
 
